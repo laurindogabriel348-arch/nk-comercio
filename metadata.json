@@ -1,0 +1,6 @@
+{
+  "name": "Avalie os Nossos Serviços",
+  "description": "Protótipo responsivo em português para avaliar Hambúrguer do Tio Lau e NK Comércio e Prestação de Serviços e enviar as duas avaliações numa única mensagem no WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
