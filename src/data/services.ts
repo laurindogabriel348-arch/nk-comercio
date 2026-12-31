@@ -61,8 +61,7 @@ export const SERVICES_TO_REVIEW: ServiceConfig[] = [
     commentPlaceholder: 'Como avalia o profissionalismo, rapidez ou qualidade do serviço?',
     fallbackTone: 'tech',
   },
-];
-
+]slice(1);
 export const INITIAL_REVIEWS: ReviewsState = {
   tioLau: { rating: 0, comment: '' },
   nkComercio: { rating: 0, comment: '' },
